@@ -52,3 +52,11 @@ La base de datos está compuesta por:
 - WSL (Ubuntu 20.04)
 - PyCharm
 
+---
+
+## Instalación
+
+Para instalar las dependencias necesarias, ejecutar el siguiente comando en la raíz del proyecto:
+
+```bash
+pip install -r requirements.txt
