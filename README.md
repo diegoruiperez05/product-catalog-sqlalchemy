@@ -31,8 +31,8 @@ This repository keeps the original commits, with their dates and messages. The v
 
 ```mermaid
 erDiagram
-    PRODUCTO ||--o{ PRODUCTO_CATEGORIA : ""
-    CATEGORIA ||--o{ PRODUCTO_CATEGORIA : ""
+    PRODUCTO ||--o{ PRODUCTO_CATEGORIA : "is linked in"
+    CATEGORIA ||--o{ PRODUCTO_CATEGORIA : "is linked in"
     PRODUCTO {
         int id PK
         string nombre "required"
