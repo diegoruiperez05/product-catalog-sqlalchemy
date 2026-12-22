@@ -2,8 +2,6 @@
 
 A console application to manage products and categories, built with Python, SQLAlchemy and SQLite. It covers the four CRUD operations and a many-to-many relationship between products and categories.
 
-**Live demo:** not deployed yet.
-
 ![Web interface listing products and categories](docs/web-catalog.png)
 
 ## Academic context
@@ -56,7 +54,7 @@ A product can belong to several categories, and a category can contain several p
 - Python 3.11 or later
 - SQLAlchemy 2 and SQLite
 - pytest and GitHub Actions for automated tests
-- Streamlit for the web demo
+- Streamlit for the web interface
 
 ## Installation
 
@@ -139,7 +137,7 @@ The tests use temporary databases. They cover the CRUD operations, the database 
 - **The database enforces the rules too.** The association table has a composite primary key, so the same pair cannot be stored twice. Required names, unique category names and non-negative quantities are also constraints.
 - **Foreign keys are switched on explicitly.** SQLite ignores them unless each connection runs `PRAGMA foreign_keys = ON`.
 - **Changes are saved completely or not at all.** Values are checked before the record is modified, and a failed commit is rolled back.
-- **Each demo visitor gets a separate in-memory database.** It starts with fictional data and disappears with the session, so visitors cannot see or change each other's data.
+- **Each web visitor gets a separate in-memory database.** It starts with fictional data and disappears with the session, so visitors cannot see or change each other's data.
 
 ## Improvements made for this portfolio
 
