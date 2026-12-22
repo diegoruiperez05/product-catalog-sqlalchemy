@@ -1,3 +1,3 @@
-pyodbc
-sqlacodegen
-SQLAlchemy
+SQLAlchemy>=2.0,<3
+# Only the web interface needs Streamlit.
+streamlit>=1.50,<2
